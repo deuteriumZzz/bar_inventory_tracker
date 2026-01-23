@@ -13,10 +13,14 @@ class Bottle(Base):
     __tablename__ = "bottles"
     id = Column(Integer, primary_key=True, index=True)
     drink_id = Column(Integer, ForeignKey("drinks.id"))
-    volume = Column(Float)  # Общий объём бутылки в мл
-    remaining = Column(Float)  # Остаток в мл
+    volume = Column(Float)
+    remaining = Column(Float)
     drink = relationship("Drink", back_populates="bottles")
     sales = relationship("Sale", back_populates="bottle")
+
+    def __repr__(self):
+        return f"<Bottle(id={self.id}, drink_id={self.drink_id}, volume={self.volume}, remaining={self.remaining})>"
+
 
 class Sale(Base):
     __tablename__ = "sales"
