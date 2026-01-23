@@ -1,6 +1,5 @@
 from sqlalchemy.orm import Session
-import models
-import schemas
+from backend import models, schemas
 
 # Drinks
 def get_drink(db: Session, drink_id: int):
