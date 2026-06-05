@@ -1,0 +1,61 @@
+.bottles-container {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.bottles-container h1 {
+  color: #333;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+.bottles-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.bottle-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.2);
+}
+
+.bottle-card h3 {
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.bottle-info {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.bottle-info p {
+  margin-bottom: 0.3rem;
+}
+
+.progress-bar {
+  background: rgba(255, 255, 255, 0.2);
+  height: 10px;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.progress-fill {
+  background: rgba(255, 255, 255, 0.8);
+  height: 100%;
+  transition: width 0.3s;
+}
+
+.percentage {
+  font-size: 0.9rem;
+  font-weight: bold;
+  opacity: 0.8;
+}
